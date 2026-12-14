@@ -15,10 +15,18 @@ export type FormData = {
 
 export default function ContactSection() {
   const t = useTranslations("Contact");
-  const { register, handleSubmit } = useForm<FormData>();
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { isSubmitting },
+  } = useForm<FormData>();
 
-  function onSubmit(data: FormData) {
-    sendEmail(data);
+  async function onSubmit(data: FormData) {
+    const ok = await sendEmail(data);
+    if (ok) {
+      reset();
+    }
   }
 
   return (
@@ -143,9 +151,10 @@ export default function ContactSection() {
               <div className="flex flex-col space-y-4 mt-6">
                 <button
                   type="submit"
-                  className="w-full h-10 rounded-md font-semibold bg-light text-neutral-800"
+                  disabled={isSubmitting}
+                  className="w-full h-10 rounded-md font-semibold bg-light text-neutral-800 disabled:opacity-60 disabled:cursor-not-allowed"
                 >
-                  {t("send_message")}
+                  {isSubmitting ? t("sending") : t("send_message")}
                 </button>
 
                 <div className="text-center text-sm text-light-secondary">
