@@ -13,8 +13,8 @@ const FEATURED_PROJECT_IDS: ProjectName[] = [
   "Veritate",
   "Zahn Leitner",
   "Ferienhaus Lustenau",
+  "Now & Again",
   "Socialfolio",
-  "Together",
 ];
 
 export default async function ProjectsSection({ lang }: { lang: Locale }) {
