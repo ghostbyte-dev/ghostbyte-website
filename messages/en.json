@@ -230,26 +230,9 @@
     },
     "now-and-again": {
       "meta_title": "Now & Again by Ghostbyte",
-      "features": {
-        "home": {
-          "alt": "Task list in Now & Again with a progress bar for each task",
-          "title": "See what's due",
-          "text": "Each bar has one segment per day. It turns orange when a task is due today and red when it's overdue. The label next to it says the same in words."
-        },
-        "edit": {
-          "alt": "Editing a task and its interval in Now & Again",
-          "title": "Set your own interval",
-          "text": "Choose anything from 1 to 365 days. Forgot to check something off? Just change the date you last did it."
-        },
-        "widget": {
-          "alt": "Now & Again widget on a phone's home screen",
-          "title": "Check off from the home screen",
-          "text": "The widget shows your tasks and lets you mark them as done without opening the app."
-        }
-      },
       "overview": "Some things matter because you do them regularly: calling a friend, watering the plants, going for a run. In Now & Again, you choose the longest break you're okay with for each task. Check it off when you've done it, and the clock starts over. Doing it early is always fine.",
       "overview_more": "A daily reminder tells you what's due and stays quiet when there's nothing to do. The app needs no account and has no ads or tracking. Your tasks stay on your device.",
-      "hero_alt": "Now & Again task list, home screen widget and task editor"
+      "hero_alt": "Now & Again task list and home screen widget"
     },
     "pixelix": {
       "meta_title": "Pixelix | Ghostbyte",

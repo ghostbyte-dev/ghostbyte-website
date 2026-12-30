@@ -230,26 +230,9 @@
     },
     "now-and-again": {
       "meta_title": "Now & Again von Ghostbyte",
-      "features": {
-        "home": {
-          "alt": "Aufgabenliste in Now & Again mit einem Fortschrittsbalken pro Aufgabe",
-          "title": "Sehen, was ansteht",
-          "text": "Jeder Balken hat ein Segment pro Tag. Er wird orange, wenn eine Aufgabe heute fällig ist, und rot, wenn sie überfällig ist. Daneben steht dasselbe in Worten."
-        },
-        "edit": {
-          "alt": "Bearbeiten einer Aufgabe und ihres Intervalls in Now & Again",
-          "title": "Eigene Intervalle festlegen",
-          "text": "Möglich ist alles von 1 bis 365 Tagen. Abhaken vergessen? Einfach das Datum ändern, an dem die Aufgabe zuletzt erledigt wurde."
-        },
-        "widget": {
-          "alt": "Widget von Now & Again auf dem Startbildschirm eines Smartphones",
-          "title": "Direkt am Startbildschirm abhaken",
-          "text": "Das Widget zeigt die Aufgaben an. Sie lassen sich abhaken, ohne die App zu öffnen."
-        }
-      },
       "overview": "Manches ist wichtig, weil man es regelmäßig tut: Freunde anrufen, Pflanzen gießen, laufen gehen. In Now & Again legt man für jede Aufgabe die längste Pause fest, die in Ordnung ist. Nach dem Abhaken startet die Uhr neu. Früher erledigen ist immer okay.",
       "overview_more": "Eine tägliche Erinnerung zeigt, was fällig ist, und bleibt still, wenn nichts ansteht. Die App braucht kein Konto und kommt ohne Werbung und Tracking aus. Die Aufgaben bleiben auf dem Gerät.",
-      "hero_alt": "Now & Again: Aufgabenliste, Widget am Startbildschirm und Bearbeiten einer Aufgabe"
+      "hero_alt": "Now & Again: Aufgabenliste und Widget am Startbildschirm"
     },
     "pixelix": {
       "meta_title": "Pixelix | Ghostbyte",
