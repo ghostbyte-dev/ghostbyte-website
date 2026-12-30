@@ -16,12 +16,12 @@
   "Hero": {
     "title_line_1": "Turning Ideas Into",
     "title_line_2": "Digital Reality",
-    "description": "Ghostbyte is a small software studio based in Austria. We design and build websites, apps, and custom software that are fast, reliable, and made to solve real problems.",
+    "description": "Ghostbyte is a small software studio in Austria. We design, build and maintain websites, apps and custom software.",
     "view_our_work": "View our Work",
     "contact_us": "Contact us",
     "headline_1": "We build",
-    "headline_2": "Modern",
-    "headline_3": "Software"
+    "headline_2": "websites",
+    "headline_3": "& apps"
   },
   "Projects": {
     "features_projects": "Featured Projects",
@@ -30,7 +30,7 @@
     "android_application": "Android App",
     "web_app": "Web App",
     "resource_hub": "Resource Hub",
-    "pixelix_description": "An open-source mobile app for the Fediverse with a clean design and a focus on a great user experience.",
+    "pixelix_description": "A free, open-source app for sharing and discovering photos on Pixelfed and Vernissage. Available for Android and iOS.",
     "github_release_stast_description": "Github Release Stats is a tool to check the stats of Github repositories. You can check the download history of releases and the star history of repositories.",
     "now_and_again_description": "An open-source app for the things you want to do regularly. Set the longest break you're okay with, and the clock restarts every time you're done.",
     "daily_tasks_description": "A minimalist app that helps you prioritize your tasks each day using the Ivy Lee Method for better focus and productivity.",
@@ -85,15 +85,15 @@
   },
   "Services": {
     "title": "Our Services",
-    "description": "Whether you need a website, a mobile app, or a custom solution, we’re here to help. We combine thoughtful design with reliable technology to build software that fits your needs.",
+    "description": "We work on small websites as well as larger apps and take care of the whole project, from the first design to maintenance after launch.",
     "mobile_development": "Mobile Development",
     "mobile_development_description": "We build mobile apps for iOS and Android using both native and cross-platform technologies. Whether it's a customer-facing app or an internal business tool, we focus on creating apps that feel fast, reliable, and easy to use. We can help with everything from the initial idea to publishing your app on the App Store and Google Play.",
     "web_development": "Web Development",
     "web_development_description": "We create websites and web applications of all sizes, from simple landing pages to larger platforms with custom functionality. Our goal is to build websites that load quickly, work well on every device, and are easy to update and maintain long after they're launched.",
     "seo": "Search Engine Optimization",
-    "seo_description": "A well-designed website is only useful if people can find it. We build websites with search engines in mind by following modern best practices for performance, accessibility, and technical SEO. We also help improve existing websites to make them easier to discover.",
+    "seo_description": "We build websites so that search engines can read them easily: fast, accessible and clearly structured. We can also check an existing website and improve it step by step.",
     "ui_ux_design": "UI/UX Design",
-    "ui_ux_design_description": "Good design is about more than making something look nice. We design interfaces that are clear, consistent, and easy to navigate, helping people accomplish what they came to do without unnecessary complexity. Every project is designed with real users in mind.",
+    "ui_ux_design_description": "We design interfaces that are clear and easy to use. We'd rather leave something out than make it complicated.",
     "maintainance_support": "Maintenance & Support",
     "maintainance_support_description": "Launching a website or app is only the beginning. We provide ongoing support, whether it's fixing issues, adding new features, keeping dependencies up to date, or making improvements as your project grows. We aim to build long-term relationships and be available whenever you need us."
   },
@@ -139,7 +139,7 @@
   },
   "Meta": {
     "title": "Ghostbyte – Web & App Development Studio in Austria",
-    "description": "Ghostbyte is your partner for modern web & app development. We create custom software solutions with a focus on design, performance, and usability.",
+    "description": "Ghostbyte is a small software studio in Austria. We build websites, apps and custom software, and many of our own projects are open source.",
     "descriptionImprint": "Imprint of Ghostbyte",
     "titleImprint": "Ghostbyte - Imprint",
     "titlePrivacy": "Ghostbyte - Privacy Policy",
@@ -286,6 +286,6 @@
   },
   "Blog": {
     "title": "Our Blog",
-    "description": "At Ghostbyte, we love building thoughtful software and sharing what we learn along the way. Here you'll find deep dives into web and app development and behind-the-scenes looks at our projects."
+    "description": "We write about what we're working on, what we've learned and what went wrong along the way."
   }
 }
