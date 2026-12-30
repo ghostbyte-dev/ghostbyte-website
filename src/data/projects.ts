@@ -13,6 +13,8 @@ export interface ProjectData {
     id: ProjectName;
     name: string;
     image: string;
+    /** Plays in place of the image, which stays as poster and fallback. */
+    video?: string;
     logo: string;
     categoryKey: string;
     descriptionKey: string;
@@ -38,6 +40,7 @@ export const PROJECTS: ProjectData[] = [
         id: "Ferienhaus Lustenau",
         name: "Ferienhaus Lustenau",
         image: "/img/projects/ferienhaus_lustenau_screenshot.png",
+        video: "/img/ferienhaus.mp4",
         logo: "/img/projects/pixelix_logo.webp",
         categoryKey: "website",
         descriptionKey: "ferienhaus_lustenau_description",

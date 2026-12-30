@@ -1,18 +1,19 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ResolvedProjectData } from "../data/projects";
+import ProjectVideo from "./ProjectVideo";
 
 interface Props {
   projectDetails: ResolvedProjectData;
 }
 
 export default function Project({ projectDetails }: Props) {
-  const { name, image, category, description, link } = projectDetails;
+  const { name, image, video, category, description, link } = projectDetails;
 
   return (
     <Link href={link} className="h-full">
       <div className="group flex flex-col h-full transition-all duration-300">
-        <div className="relative aspect-5/3 overflow-hidden rounded-lg">
+        <div className="relative aspect-video overflow-hidden rounded-lg">
           <div className="absolute inset-0 z-10" />
           <Image
             src={image}
@@ -21,6 +22,12 @@ export default function Project({ projectDetails }: Props) {
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             className="object-cover transition-transform duration-500 group-hover:scale-110"
           />
+          {video && (
+            <ProjectVideo
+              src={video}
+              className="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-110"
+            />
+          )}
         </div>
         <div className="pt-4">
           <div className="flex items-center space-x-3 mb-1">
