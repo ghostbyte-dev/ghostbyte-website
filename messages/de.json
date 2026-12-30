@@ -97,5 +97,36 @@
     "descriptionPrivacy": "Datenschutzerklärung von Ghostbyte",
     "titleImprint": "Ghostbyte - Impressum",
     "titlePrivacy": "Ghostbyte - Datenschutzrichtlinie"
+  },
+  "Faq": {
+    "title": "FAQ",
+    "services": {
+      "question": "Was machen wir?",
+      "answer": "Wir gestalten und entwickeln Websites, Webanwendungen und Apps für iOS und Android. Auch UI/UX Design, Suchmaschinenoptimierung und die Wartung nach dem Launch übernehmen wir."
+    },
+    "duration": {
+      "question": "Wie lange dauern unsere Projekte?",
+      "answer": "Das hängt vom Umfang ab. Eine einfache Landingpage setzen wir deutlich schneller um als eine App oder eine Plattform mit individuellen Funktionen. Sobald wir die Anforderungen besprochen haben, legen wir einen realistischen Zeitplan fest."
+    },
+    "cost": {
+      "question": "Was kosten unsere Websites und Apps?",
+      "answer": "Wir kalkulieren jedes Projekt individuell, je nach Design, Funktionen und Menge an Inhalten. Nach einem ersten Gespräch erstellen wir ein Angebot."
+    },
+    "maintenance": {
+      "question": "Betreuen wir Projekte auch nach dem Launch?",
+      "answer": "Ja. Wir beheben Fehler, halten die Technik aktuell und ergänzen neue Funktionen, wenn ein Projekt wächst."
+    },
+    "changes": {
+      "question": "Setzen wir auch spätere Änderungen um?",
+      "answer": "Ja, Änderungen setzen wir jederzeit gerne um. Wenn Texte und Bilder auch ohne uns bearbeitet werden sollen, planen wir das von Anfang an ein."
+    },
+    "mobile": {
+      "question": "Funktionieren unsere Websites auch auf dem Smartphone?",
+      "answer": "Ja. Wir entwickeln jede Website so, dass sie sich dem Bildschirm anpasst, egal ob Smartphone, Tablet oder Desktop-Computer."
+    },
+    "existing": {
+      "question": "Verbessern wir auch bestehende Websites?",
+      "answer": "Ja. Wir machen bestehende Websites schneller, barriereärmer und in Suchmaschinen leichter auffindbar. Zuerst sehen wir uns die aktuelle Website an und klären, was am meisten bringt."
+    }
   }
 }

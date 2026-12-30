@@ -97,5 +97,36 @@
     "titleImprint": "Ghostbyte - Imprint",
     "titlePrivacy": "Ghostbyte - Privacy Policy",
     "descriptionPrivacy": "Privacy Policy of Ghostbyte"
+  },
+  "Faq": {
+    "title": "FAQ",
+    "services": {
+      "question": "What do we do?",
+      "answer": "We design and build websites, web applications and mobile apps for iOS and Android. We also take care of UI/UX design, search engine optimization, and maintenance after launch."
+    },
+    "duration": {
+      "question": "How long do our projects take?",
+      "answer": "That depends on the scope. We finish a simple landing page much faster than an app or a platform with custom features. Once we've talked through the requirements, we set a realistic timeline."
+    },
+    "cost": {
+      "question": "How much do our websites and apps cost?",
+      "answer": "We price every project individually, based on the design, the features and the amount of content. After a first conversation, we put together a quote."
+    },
+    "maintenance": {
+      "question": "Do we look after projects once they're live?",
+      "answer": "Yes. We fix issues, keep dependencies up to date and add new features as a project grows."
+    },
+    "changes": {
+      "question": "Do we make changes after launch?",
+      "answer": "Yes, we're happy to make changes at any time. If texts and images should be editable without us, we plan for that from the start."
+    },
+    "mobile": {
+      "question": "Do our websites work on phones?",
+      "answer": "Yes. We build every website to adapt to the screen it's on, whether that's a phone, a tablet or a desktop computer."
+    },
+    "existing": {
+      "question": "Do we also improve existing websites?",
+      "answer": "Yes. We make existing websites faster, more accessible and easier to find on search engines. We start by looking at the current site and working out what will help most."
+    }
   }
 }
