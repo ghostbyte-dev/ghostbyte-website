@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "highlight.js/styles/atom-one-light.css";
+@import "highlight.js/styles/atom-one-light.css" layer(base);
 
 @theme {
   --color-light: #f2ede4;
@@ -100,63 +100,114 @@
     }
   }
 
+  /* Blog posts */
   .markdown {
-    @apply text-lg leading-relaxed;
+    @apply text-base md:text-lg leading-7 md:leading-8 font-normal text-neutral-700 wrap-break-word;
   }
 
   .markdown p,
   .markdown ul,
-  .markdown ol,
-  .markdown blockquote {
-    @apply my-6;
+  .markdown ol {
+    @apply my-5;
+  }
+
+  /* Headings sit closer to the text they introduce than to the text above. */
+  .markdown h1,
+  .markdown h2,
+  .markdown h3,
+  .markdown h4,
+  .markdown h5,
+  .markdown h6 {
+    @apply text-neutral-800 font-bold tracking-tight text-balance scroll-mt-28;
   }
 
   .markdown h1 {
-    @apply text-4xl mt-6 leading-snug font-bold;
+    @apply text-3xl md:text-4xl leading-tight mt-14 mb-5;
   }
 
   .markdown h2 {
-    @apply text-3xl mt-12 leading-snug font-bold;
+    @apply text-2xl md:text-3xl leading-tight mt-12 md:mt-14 mb-4;
   }
 
   .markdown h3 {
-    @apply text-2xl mt-8 mb-4 leading-snug font-bold;
+    @apply text-xl md:text-2xl leading-snug mt-9 mb-3;
   }
 
-  .markdown h4 {
-    @apply text-2xl mt-6 mb-4 leading-snug;
+  .markdown h4,
+  .markdown h5,
+  .markdown h6 {
+    @apply text-lg md:text-xl leading-snug mt-8 mb-2;
   }
 
-  .markdown hr {
-    @apply my-10;
+  .markdown :is(h1, h2, h3, h4, h5, h6) + * {
+    @apply mt-0;
+  }
+
+  .markdown :is(h1, h2, h3, h4, h5, h6) + :is(h2, h3, h4, h5, h6) {
+    @apply mt-6;
+  }
+
+  .markdown strong {
+    @apply font-semibold text-neutral-800;
   }
 
   .markdown a {
-    @apply underline font-medium hover:text-neutral-800;
+    @apply underline font-medium text-neutral-800 decoration-neutral-400 decoration-1 underline-offset-4 transition-colors hover:decoration-neutral-800;
   }
 
   .markdown ul {
-    @apply list-disc ml-5;
+    @apply list-disc pl-6;
   }
 
   .markdown ol {
-    @apply list-decimal ml-5;
+    @apply list-decimal pl-6;
   }
 
-  .markdown code {
-    @apply text-sm my-3 rounded-xl;
+  .markdown li {
+    @apply my-2 pl-1 marker:text-neutral-500;
+  }
+
+  .markdown li > :is(p, ul, ol) {
+    @apply my-2;
+  }
+
+  .markdown hr {
+    @apply my-12 border-neutral-300;
   }
 
   .markdown img {
-    @apply my-3 rounded-xl;
+    @apply my-8 rounded-xl;
   }
 
   .markdown blockquote {
-    @apply relative bg-white border-l-4 border-l-neutral-800 p-2.5 pl-5 my-5 italic rounded-xl;
+    @apply bg-white border-l-4 border-l-neutral-800 px-5 py-4 my-7 italic rounded-xl;
   }
 
   .markdown blockquote p {
-    @apply m-0;
+    @apply my-3;
+  }
+
+  .markdown code {
+    @apply text-[0.875em] bg-white rounded-md px-1.5 py-0.5;
+  }
+
+  .markdown pre {
+    @apply my-7 rounded-xl overflow-x-auto bg-white text-sm leading-6;
+  }
+
+  /* The block's own padding and background come from pre. */
+  .markdown pre code {
+    @apply block w-fit min-w-full text-[1em] bg-transparent rounded-none p-5;
+  }
+
+  .markdown blockquote > :first-child,
+  .markdown > :first-child {
+    @apply mt-0;
+  }
+
+  .markdown blockquote > :last-child,
+  .markdown > :last-child {
+    @apply mb-0;
   }
 
   .project-page h2 {
