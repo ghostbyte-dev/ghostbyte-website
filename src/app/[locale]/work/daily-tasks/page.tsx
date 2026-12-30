@@ -1,21 +1,40 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n-config";
 import MoreProjects from "@/src/components/projects/MoreProjects";
 import ProjectHero from "@/src/components/projects/ProjectHero";
+import { localizedMetadata } from "@/src/utils/localizedMetadata";
 
-export const metadata: Metadata = {
-  title: "Daily Tasks by Ghostbyte",
-  alternates: {
-    canonical: "https://ghostbyte.dev/work/daily-tasks",
-  },
-};
+interface Props {
+  params: Promise<{ locale: Locale }>;
+}
 
-export default async function VeritatePage(props: {
-  params: Promise<{ lang: Locale }>;
-}) {
-  const { lang } = await props.params;
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.daily-tasks",
+    locale,
+  });
+
+  return localizedMetadata({
+    locale,
+    path: "/work/daily-tasks",
+    title: t("meta_title"),
+  });
+}
+
+export default async function VeritatePage({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.daily-tasks",
+    locale,
+  });
+  const tCommon = await getTranslations({
+    namespace: "ProjectPages.common",
+    locale,
+  });
 
   return (
     <div>
@@ -23,20 +42,20 @@ export default async function VeritatePage(props: {
         title="Daily Tasks"
         stats={[
           {
-            label: "Link",
+            label: tCommon("link"),
             value: "Play Store",
             href: "https://play.google.com/store/apps/details?id=com.daniebeler.dailytasks",
           },
           {
-            label: "Started",
+            label: tCommon("started"),
             value: "2020",
           },
           {
-            label: "Project Type",
-            value: "App",
+            label: tCommon("project_type"),
+            value: tCommon("app"),
           },
           {
-            label: "Downloads",
+            label: tCommon("downloads"),
             value: "500+",
           },
         ]}
@@ -44,7 +63,7 @@ export default async function VeritatePage(props: {
       <div className="container mb-20">
         <Image
           src="/img/projects/daily-tasks/hero.webp"
-          alt="Veritate Hero"
+          alt={tCommon("screenshot_alt", { name: "Daily Tasks" })}
           width={0}
           height={0}
           sizes="100vw"
@@ -52,18 +71,14 @@ export default async function VeritatePage(props: {
           priority
         />
 
-        <h2 className="text-3xl mt-10 mb-2">Overview</h2>
-        <p className="mb-10">
-          Daily Tasks is a mobile app for the Ivy Lee Method, which is a
-          productivity method. Daily Tasks is available for Android in Google
-          Play Store.
-        </p>
+        <h2 className="text-3xl mt-10 mb-2">{tCommon("overview")}</h2>
+        <p className="mb-10">{t("overview")}</p>
       </div>
 
       <div className="container"></div>
 
       <MoreProjects
-        lang={lang}
+        lang={locale}
         projectsToShow={["Pixelix", "Ferienhaus Lustenau"]}
       />
     </div>

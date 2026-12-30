@@ -1,21 +1,40 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n-config";
 import MoreProjects from "@/src/components/projects/MoreProjects";
 import ProjectHero from "@/src/components/projects/ProjectHero";
+import { localizedMetadata } from "@/src/utils/localizedMetadata";
 
-export const metadata: Metadata = {
-  title: "Socialfolio | Ghostbyte",
-  alternates: {
-    canonical: "https://ghostbyte.dev/work/socialfolio",
-  },
-};
+interface Props {
+  params: Promise<{ locale: Locale }>;
+}
 
-export default async function VeritatePage(props: {
-  params: Promise<{ lang: Locale }>;
-}) {
-  const { lang } = await props.params;
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.socialfolio",
+    locale,
+  });
+
+  return localizedMetadata({
+    locale,
+    path: "/work/socialfolio",
+    title: t("meta_title"),
+  });
+}
+
+export default async function VeritatePage({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.socialfolio",
+    locale,
+  });
+  const tCommon = await getTranslations({
+    namespace: "ProjectPages.common",
+    locale,
+  });
 
   return (
     <div>
@@ -23,20 +42,20 @@ export default async function VeritatePage(props: {
         title="Socialfolio"
         stats={[
           {
-            label: "Link",
+            label: tCommon("link"),
             value: "socialfolio.me",
             href: "https://socialfolio.me",
           },
           {
-            label: "Project Start",
+            label: tCommon("project_start"),
             value: "2025",
           },
           {
-            label: "Project Type",
-            value: "Web Platform",
+            label: tCommon("project_type"),
+            value: tCommon("web_platform"),
           },
           {
-            label: "Users",
+            label: tCommon("users"),
             value: "220+",
           },
         ]}
@@ -44,7 +63,7 @@ export default async function VeritatePage(props: {
       <div className="container mb-20">
         <Image
           src="/img/projects/socialfolio/hero.webp"
-          alt="Socialfolio Hero"
+          alt={tCommon("screenshot_alt", { name: "Socialfolio" })}
           width={0}
           height={0}
           sizes="100vw"
@@ -52,17 +71,14 @@ export default async function VeritatePage(props: {
           priority
         />
 
-        <h2 className="text-3xl mt-10 mb-2">Overview</h2>
-        <p className="mb-10">
-          Socialfolio is a Web-App where users can register an account and
-          create a sharable personal portfolio page.
-        </p>
+        <h2 className="text-3xl mt-10 mb-2">{tCommon("overview")}</h2>
+        <p className="mb-10">{t("overview")}</p>
       </div>
 
       <div className="container"></div>
 
       <MoreProjects
-        lang={lang}
+        lang={locale}
         projectsToShow={["Ferienhaus Lustenau", "Pixelix"]}
       />
     </div>

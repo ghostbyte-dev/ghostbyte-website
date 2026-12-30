@@ -10,14 +10,18 @@
     "turning_ideas_in_digital_reality": "Wir verwandeln Ideen in digitale Realität",
     "ghostbyte_all_rights_reserved": "Ghostbyte. Alle Rechte vorbehalten.",
     "navigation": "Navigation",
-    "blog": "Blog"
+    "blog": "Blog",
+    "legal": "Rechtliches"
   },
   "Hero": {
     "title_line_1": "Wir verwandeln Ideen",
     "title_line_2": "in digitale Realität",
-    "description": "Ghostbyte ist ein Softwareentwicklungsstudio, das sich auf die Erstellung herausragender digitaler Erlebnisse für Unternehmen und Marken spezialisiert hat.",
+    "description": "Ghostbyte ist ein kleines Softwarestudio aus Österreich. Wir gestalten, entwickeln und betreuen Websites, Apps und individuelle Software.",
     "view_our_work": "Unsere Arbeit",
-    "contact_us": "Kontakt"
+    "contact_us": "Kontakt",
+    "headline_1": "Wir bauen",
+    "headline_2": "Websites",
+    "headline_3": "& Apps"
   },
   "Projects": {
     "features_projects": "Unsere Projekte",
@@ -26,8 +30,9 @@
     "android_application": "Android App",
     "web_app": "Webanwendung",
     "resource_hub": "Ressourcen Sammlung",
-    "pixelix_description": "Eine funktionsreiche mobile App mit vielen coolen Features.",
+    "pixelix_description": "Eine kostenlose Open-Source-App, um Fotos auf Pixelfed und Vernissage zu teilen und zu entdecken. Verfügbar für Android und iOS.",
     "github_release_stast_description": "GitHub Release Stats zeigt die Downloadzahlen von Releases und die Entwicklung der Sterne eines Repositories auf einen Blick.",
+    "now_and_again_description": "Eine Open-Source-App für alles, was du regelmäßig tun möchtest. Lege die längste Pause fest, die für dich in Ordnung ist. Sobald du es erledigt hast, startet die Uhr neu.",
     "daily_tasks_description": "Eine minimalistische App, mit der Aufgaben nach der Ivy-Lee-Methode priorisiert werden - für mehr Fokus und gesteigerte Produktivität.",
     "socialfolio_description": "Eine einfache Möglichkeit, alle Social-Media-Profile an einem Ort zu teilen.",
     "library_description": "Eine Sammlung vieler nützlicher Websites und Tools. Sie sind nach Kategorien sortiert und mit Tags versehen, um schnell das Richtige zu finden.",
@@ -36,14 +41,16 @@
     "ferienhaus_lustenau_description": "Website für das Ferienhaus Lustenau.",
     "zahn_leitner_description": "Website für eine Zahnarztpraxis in Wien",
     "website": "Website",
-    "more_projects_title": "Weitere Projekte"
+    "more_projects_title": "Weitere Projekte",
+    "view_all": "Alle Projekte ansehen",
+    "title": "Unsere Projekte"
   },
   "Team": {
     "title": "Unser Team",
     "description": "Ghostbyte ist ein kleines, aber engagiertes Team von Entwicklern, die leidenschaftlich daran arbeiten, innovative und hochwertige digitale Produkte zu schaffen.",
-    "daniel_job": "CEO & Creative Director",
+    "daniel_job": "Co-Founder",
     "daniel_description": "Daniel ist ein Entwickler, der leidenschaftlich daran arbeitet, innovative und benutzerfreundliche Softwarelösungen zu schaffen.",
-    "emanuel_job": "CTO & Lead Developer",
+    "emanuel_job": "Co-Founder",
     "emanuel_description": "Emanuel bringt Fachkenntnisse in der Entwicklung und Problemlösung mit und sorgt dafür, dass bei Ghostbyte qualitativ hochwertige und effiziente Anwendungen entstehen.",
     "locationsTitle": "Unsere Standorte",
     "locationsDescription": "Unsere Standorte sind Lustenau und Wien. Während wir in Wien studieren, arbeiten wir von beiden Orten aus an unseren Projekten. So bleiben wir sowohl in Vorarlberg als auch in der Hauptstadt präsent."
@@ -58,23 +65,37 @@
     "subject_label": "Betreff",
     "subject_placeholder": "Um was geht es?",
     "message_label": "Nachricht",
-    "message_placeholder": "...",
+    "message_placeholder": "Erzählen Sie uns von Ihrem Projekt...",
     "send_message": "Nachricht senden",
-    "mail_directly": "Oder erreiche uns direkt unter"
+    "mail_directly": "Oder erreiche uns direkt unter",
+    "sending": "Wird gesendet...",
+    "success": "Vielen Dank für Ihre Nachricht!",
+    "error": "Ihre Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt eine E-Mail.",
+    "vienna": "Wien",
+    "austria": "Österreich",
+    "map": {
+      "office": "Unser Büro",
+      "title": "Karte",
+      "marker": "Kartenmarkierung",
+      "attribution": "Quellenangaben ein- oder ausblenden",
+      "zoom_ctrl": "Zum Zoomen Strg gedrückt halten und scrollen",
+      "zoom_cmd": "Zum Zoomen ⌘ gedrückt halten und scrollen",
+      "two_fingers": "Karte mit zwei Fingern verschieben"
+    }
   },
   "Services": {
     "title": "Unsere Leistungen",
-    "description": "Wir bieten ein umfassendes Spektrum an Softwareentwicklungsdiensten, um Ihr Unternehmen zum Erfolg zu führen.",
+    "description": "Wir übernehmen kleine Websites genauso gerne wie größere Apps und kümmern uns um das ganze Projekt, vom ersten Entwurf bis zur Wartung nach dem Launch.",
     "mobile_development": "App-Entwicklung",
-    "mobile_development_description": "Wir entwickeln native und plattformübergreifende Apps für iOS und Android, die herausragende Nutzererlebnisse bieten.",
+    "mobile_development_description": "Wir entwickeln Apps für iOS und Android, nativ oder plattformübergreifend. Auf Wunsch begleiten wir das Projekt von der ersten Idee bis zur Veröffentlichung im App Store und bei Google Play.",
     "web_development": "Web Entwicklung",
-    "web_development_description": "Von einfachen Websites bis hin zu komplexen Webanwendungen – wir entwickeln responsive und leistungsstarke Weblösungen.",
+    "web_development_description": "Wir entwickeln Websites und Webanwendungen, von der einfachen Landingpage bis zur Plattform mit eigenen Funktionen. Wichtig ist uns, dass sie schnell laden, auf jedem Gerät funktionieren und sich gut warten lassen.",
     "seo": "SEO",
-    "seo_description": "Wir optimieren Ihre Website für Suchmaschinen, um die Sichtbarkeit zu erhöhen, mehr Besucher zu gewinnen und Ihrer Zielgruppe zu helfen, Sie auf natürliche Weise zu finden.",
+    "seo_description": "Wir bauen Websites so, dass Suchmaschinen sie gut lesen können: schnell, barrierearm und klar strukturiert. Auch bestehende Websites sehen wir uns gerne an und verbessern sie Schritt für Schritt.",
     "ui_ux_design": "UI/UX Design",
-    "ui_ux_design_description": "Wir gestalten intuitive und visuell ansprechende Benutzeroberflächen, die das Nutzererlebnis verbessern und die Interaktion fördern.",
+    "ui_ux_design_description": "Wir gestalten Oberflächen, die verständlich und einfach zu bedienen sind. Lieber lassen wir etwas weg, als es kompliziert zu machen.",
     "maintainance_support": "Wartung & Support",
-    "maintainance_support_description": "Wir bieten kontinuierliche Wartungs- und Supportleistungen, damit Ihre Software dauerhaft optimal funktioniert."
+    "maintainance_support_description": "Nach dem Launch sind wir weiter da: Wir beheben Fehler, halten die Technik aktuell und ergänzen neue Funktionen, wenn sie gebraucht werden."
   },
   "Imprint": {
     "title": "Impressum",
@@ -84,17 +105,170 @@
     "disclaimer_headline": "Haftungsausschluss",
     "disclaimer_content": "Die auf dieser Website bereitgestellten Informationen dienen ausschließlich allgemeinen Informationszwecken. Ghostbyte GesbR übernimmt keine Gewähr für die Richtigkeit, Vollständigkeit oder Nützlichkeit der auf dieser Seite enthaltenen Informationen.",
     "liability_headline": "Haftung für Links",
-    "liability_content": "Diese Website kann Links zu externen Webseiten enthalten. Ghostbyte GesbR hat keinen Einfluss auf den Inhalt externer Webseiten und übernimmt keine Verantwortung für diese."
+    "liability_content": "Diese Website kann Links zu externen Webseiten enthalten. Ghostbyte GesbR hat keinen Einfluss auf den Inhalt externer Webseiten und übernimmt keine Verantwortung für diese.",
+    "description": "Nicht besonders spannend, aber wichtig: wer hinter dieser Website steht.",
+    "email": "E-Mail"
   },
   "Privacy": {
-    "title": "Datenschutzrichtlinie"
+    "title": "Datenschutzrichtlinie",
+    "description": "Ihre Privatsphäre ist uns wichtig. So gehen wir mit Ihren Daten um.",
+    "general": {
+      "title": "Allgemeine Informationen",
+      "text": "Wir nehmen den Schutz Ihrer persönlichen Daten ernst. Diese Website ist so gestaltet, dass sie möglichst wenige personenbezogene Daten verwendet.\n\nPersonenbezogene Daten werden nur verarbeitet, wenn dies technisch notwendig ist oder wenn Sie uns die Daten freiwillig mitteilen (z. B. über das Kontaktformular)."
+    },
+    "hosting": {
+      "title": "Hosting",
+      "text": "Diese Website wird von Netlify, Inc. gehostet. Beim Aufruf dieser Website kann Netlify automatisch technische Daten (wie IP-Adresse, Browsertyp und Zugriffszeit) in Server-Logfiles verarbeiten."
+    },
+    "tracking": {
+      "title": "Kein Tracking / keine Analyse",
+      "text": "Wir verwenden keine Cookies für Tracking, keine Analysetools und keine Werbedienste. Es findet keine Erstellung von Nutzerprofilen und kein Verhaltenstracking statt."
+    },
+    "contact_form": {
+      "title": "Kontaktformular",
+      "text": "Wenn Sie uns über das Kontaktformular kontaktieren, werden die von Ihnen angegebenen Daten (wie Name, E-Mail-Adresse und Inhalt der Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage verarbeitet."
+    },
+    "email": {
+      "title": "Kommunikation per E-Mail",
+      "text": "Wenn Sie uns per E-Mail kontaktieren (direkt oder über das Kontaktformular), wird Ihre Nachricht zur Bearbeitung der Anfrage gespeichert. Bitte beachten Sie, dass die E-Mail-Kommunikation je nach Ihrer E-Mail-Infrastruktur über externe E-Mail-Anbieter übertragen werden kann."
+    },
+    "changes": {
+      "title": "Änderungen dieser Datenschutzerklärung",
+      "text": "Wir behalten uns vor, diese Datenschutzerklärung anzupassen, um rechtlichen Anforderungen oder Änderungen unserer Leistungen zu entsprechen."
+    }
   },
   "Meta": {
     "title": "Ghostbyte – Web & App Development Studio aus Österreich",
-    "description": "Ghostbyte ist dein Partner für moderne Web- & App-Entwicklung. Wir realisieren individuelle Softwarelösungen mit Fokus auf Design, Performance & Usability.",
+    "description": "Ghostbyte ist ein kleines Softwarestudio aus Österreich. Wir entwickeln Websites, Apps und individuelle Software. Viele unserer eigenen Projekte sind Open Source.",
     "descriptionImprint": "Impressum von Ghostbyte",
     "descriptionPrivacy": "Datenschutzerklärung von Ghostbyte",
     "titleImprint": "Ghostbyte - Impressum",
-    "titlePrivacy": "Ghostbyte - Datenschutzrichtlinie"
+    "titlePrivacy": "Ghostbyte - Datenschutzrichtlinie",
+    "titleWork": "Projekte | Ghostbyte",
+    "titleBlog": "Blog | Ghostbyte"
+  },
+  "Faq": {
+    "title": "FAQ",
+    "services": {
+      "question": "Was machen wir?",
+      "answer": "Wir gestalten und entwickeln Websites, Webanwendungen und Apps für iOS und Android. Auch UI/UX Design, Suchmaschinenoptimierung und die Wartung nach dem Launch übernehmen wir."
+    },
+    "duration": {
+      "question": "Wie lange dauern unsere Projekte?",
+      "answer": "Das hängt vom Umfang ab. Eine einfache Landingpage setzen wir deutlich schneller um als eine App oder eine Plattform mit individuellen Funktionen. Sobald wir die Anforderungen besprochen haben, legen wir einen realistischen Zeitplan fest."
+    },
+    "cost": {
+      "question": "Was kosten unsere Websites und Apps?",
+      "answer": "Wir kalkulieren jedes Projekt individuell, je nach Design, Funktionen und Menge an Inhalten. Nach einem ersten Gespräch erstellen wir ein Angebot."
+    },
+    "maintenance": {
+      "question": "Betreuen wir Projekte auch nach dem Launch?",
+      "answer": "Ja. Wir beheben Fehler, halten die Technik aktuell und ergänzen neue Funktionen, wenn ein Projekt wächst."
+    },
+    "changes": {
+      "question": "Setzen wir auch spätere Änderungen um?",
+      "answer": "Ja, Änderungen setzen wir jederzeit gerne um. Wenn Texte und Bilder auch ohne uns bearbeitet werden sollen, planen wir das von Anfang an ein."
+    },
+    "mobile": {
+      "question": "Funktionieren unsere Websites auch auf dem Smartphone?",
+      "answer": "Ja. Wir entwickeln jede Website so, dass sie sich dem Bildschirm anpasst, egal ob Smartphone, Tablet oder Desktop-Computer."
+    },
+    "existing": {
+      "question": "Verbessern wir auch bestehende Websites?",
+      "answer": "Ja. Wir machen bestehende Websites schneller, barriereärmer und in Suchmaschinen leichter auffindbar. Zuerst sehen wir uns die aktuelle Website an und klären, was am meisten bringt."
+    }
+  },
+  "ProjectPages": {
+    "common": {
+      "all_projects": "Alle Projekte",
+      "overview": "Überblick",
+      "link": "Link",
+      "started": "Gestartet",
+      "project_start": "Projektstart",
+      "year": "Jahr",
+      "project_type": "Projektart",
+      "downloads": "Downloads",
+      "users": "Nutzer",
+      "source_code": "Quellcode",
+      "app": "App",
+      "website": "Website",
+      "web_app": "Web-App",
+      "web_platform": "Webplattform",
+      "screenshot_alt": "Screenshot von {name}"
+    },
+    "veritate": {
+      "meta_title": "Veritate | Ghostbyte",
+      "overview": "Für die Wiener Metal-Band Veritate haben wir eine Website gestaltet und entwickelt. Ziel war eine ansprechende Landingpage, auf der die wichtigsten Infos wie kommende Konzerte sofort zu sehen sind. Außerdem betreuen wir die Website laufend: Wir ergänzen neue Inhalte und halten die Abhängigkeiten aktuell, um Sicherheitsprobleme zu vermeiden."
+    },
+    "zahn-leitner": {
+      "meta_title": "Dr. Doris Leitner | Ghostbyte",
+      "overview": "Wir haben eine Website für die Zahnärztin Dr. Doris Leitner in Wien gestaltet und entwickelt."
+    },
+    "ferienhaus-lustenau": {
+      "meta_title": "Ferienhaus Lustenau Website von Ghostbyte",
+      "overview": "Dieser Onepager gibt einem Ferienhaus in Lustenau einen Auftritt im Web. Er enthält wichtige Infos wie Kontakt und Preise und zeigt mit vielen Bildern, was Gäste bei ihrer Buchung erwartet."
+    },
+    "socialfolio": {
+      "meta_title": "Socialfolio | Ghostbyte",
+      "overview": "Socialfolio ist eine Web-App, in der Nutzer ein Konto anlegen und eine persönliche Portfolio-Seite zum Teilen erstellen können."
+    },
+    "together": {
+      "meta_title": "Together von Ghostbyte",
+      "overview": "Together ist eine Web-App, die das Verwalten eines Haushalts einfacher macht. Die wichtigsten Funktionen sind eine gemeinsame To-do-Liste, eine gemeinsame Einkaufsliste und eine Schuldenverwaltung."
+    },
+    "github-release-stats": {
+      "meta_title": "Github Release Stats von Ghostbyte",
+      "overview": "Github Release Stats ruft über die GitHub API Statistiken zu GitHub-Releases ab, zum Beispiel die Downloadzahlen, und stellt sie übersichtlich dar."
+    },
+    "ghostbyte-library": {
+      "meta_title": "Ghostbyte Library von Ghostbyte",
+      "overview": "Ghostbyte Library ist eine große Sammlung von Links zu nützlichen Websites und Tools."
+    },
+    "daily-tasks": {
+      "meta_title": "Daily Tasks von Ghostbyte",
+      "overview": "Daily Tasks ist eine mobile App für die Ivy-Lee-Methode, eine Produktivitätsmethode. Daily Tasks ist für Android im Google Play Store verfügbar."
+    },
+    "now-and-again": {
+      "meta_title": "Now & Again von Ghostbyte",
+      "overview": "Manches ist wichtig, weil man es regelmäßig tut: Freunde anrufen, Pflanzen gießen, laufen gehen. In Now & Again legt man für jede Aufgabe die längste Pause fest, die in Ordnung ist. Nach dem Abhaken startet die Uhr neu. Früher erledigen ist immer okay.",
+      "overview_more": "Eine tägliche Erinnerung zeigt, was fällig ist, und bleibt still, wenn nichts ansteht. Die App braucht kein Konto und kommt ohne Werbung und Tracking aus. Die Aufgaben bleiben auf dem Gerät.",
+      "hero_alt": "Now & Again: Aufgabenliste und Widget am Startbildschirm"
+    },
+    "pixelix": {
+      "meta_title": "Pixelix | Ghostbyte",
+      "overview": "Mit Pixelix entwickeln wir einen funktionalen, umfangreichen und schönen mobilen Client für die Fediverse-Software <pixelfed>Pixelfed</pixelfed>.",
+      "availability": "Pixelix ist kostenlos im Google Play Store, im Apple App Store, auf F-Droid und über GitHub Releases verfügbar.",
+      "license": "Pixelix steht unter der GNU General Public License v3.0 (GPL-3.0), der Quellcode ist auf <github>GitHub</github> verfügbar.",
+      "first_steps_1": "Im Dezember 2023 haben wir mit der Entwicklung von Pixelix begonnen. Die Idee entstand, weil die ursprüngliche Pixelfed-App damals in einem schlechten Zustand war. Also haben wir uns entschieden, eine eigene Lösung zu entwickeln. Außerdem hatten wir mit Android Studio bereits kleine native Android-Apps entwickelt und wollten zum ersten Mal etwas Größeres ausprobieren.",
+      "first_steps_2": "Version 1.0 erschien drei Monate später, am 15. März 2024, zum Preis von 2 € im Google Play Store. Damals hatte die App noch ein anderes Logo. Am Anfang hatten wir keinen klaren Plan, in welche Richtung sich Pixelix entwickeln sollte, vor allem beim Design. Unsere erste Idee war ein verspieltes Design mit vielen lustigen Grafiken, so wie das Logo selbst. Wie sich herausstellte, kam das Logo aus mehreren Gründen nicht so gut an. Zum einen sah es eher nach einem Spiel als nach einer Social-Media-App aus. Zum anderen war es KI-generiert.",
+      "first_steps_3": "In den ersten Wochen hatte die App nur sehr wenige Nutzer. Es fühlte sich an, als würden unsere Mastodon-Posts im Nichts verschwinden, ohne echte Interaktionen oder großes Interesse an der App. Um mehr Nutzer zu gewinnen und mehr Feedback zu bekommen, haben wir die App im April 2024 für ein paar Tage kostenlos im Play Store angeboten.",
+      "first_steps_4": "Ende Mai 2024 hat Pixelix sein umstrittenes erstes Logo endlich abgelegt und das aktuelle bekommen. Das Logo haben wir selbst gestaltet. Der verpixelte Buchstabe „P“ passt gut zum Namen Pixelix. Auch in der Community kam die neue Version gut an. Weil wir das alte Logo in irgendeiner Form behalten wollten, haben wir die App um eine Logo-Auswahl mit mehreren Varianten erweitert.",
+      "first_steps_5": "Die erste Version der App war noch recht spartanisch. Doch schon wenige Monate nach dem ersten Release bot Pixelix Funktionen wie die Unterstützung mehrerer Konten, Pixelfed-Sammlungen, die Erkennung von Fediverse-Software und mehr.",
+      "foss_1": "Pixelix war nicht von Anfang an Open Source. Als wir aber merkten, dass sich die Community das wirklich wünscht, haben wir das GitHub-Repository im Juni 2024 öffentlich gemacht. Nach etwas Recherche kamen wir zu dem Schluss, dass die GPL-3.0 gut zu Pixelix und unseren Werten passt. Unter dieser Lizenz ist die App nun veröffentlicht.",
+      "foss_2": "Der Quellcode war damit offen, eine kostenlose APK gab es zunächst aber nicht. Das änderte sich ein paar Monate später, als wir die APK von Version 3.0.0 zusätzlich zum Play Store auch als GitHub-Release veröffentlicht haben.",
+      "stats": "Google liefert für den Play Store die Anzahl der Downloads und weitere interessante Statistiken, auf GitHub gibt es das nicht. Dadurch haben wir etwas den Überblick verloren, wie viele Menschen unsere App wirklich installieren und nutzen. Deshalb haben wir eine kleine Website entwickelt, die die Downloadzahlen über eine GitHub API abruft und zusammen mit weiteren Statistiken anzeigt. Das Projekt heißt <stats>GitHub Release Stats</stats> und funktioniert auch für andere GitHub-Releases als die von Pixelix.",
+      "promoting_1": "Da Pixelfed ein Fediverse-Dienst ist, haben wir auf Mastodon über das Projekt geschrieben und es dort beworben. Anfangs haben wir das über unsere privaten Mastodon-Konten gemacht. Ende Jänner 2025 haben wir ein eigenes Mastodon-Konto für Pixelix erstellt, um die Beiträge über Pixelix von unseren privaten zu trennen.",
+      "promoting_2": "Seit dem 14. Jänner 2025 ist die App auch auf F-Droid verfügbar.",
+      "ios": "Pixelix wurde ausschließlich für Android entwickelt, eine iOS-Version war nie geplant. Das änderte sich Ende Jänner 2025, als uns <konstantin>Konstantin</konstantin>, ein Entwickler bei JetBrains, kontaktierte und uns die Technologie Compose Multiplatform zeigte. Damit lassen sich Apps für mehrere Plattformen aus einer einzigen Codebasis entwickeln. Konstantin bot uns an, unser gesamtes Projekt auf Compose Multiplatform zu migrieren, falls wir Interesse hätten. Dieses Angebot konnten wir natürlich nicht ablehnen, einerseits aus Neugier und andererseits, weil Pixelix so auch auf Apple-Geräten verfügbar werden konnte. Die Migration hat sehr gut funktioniert, und nur wenige Wochen später lief die App auch auf iOS. Um eine App im Apple App Store zu veröffentlichen, braucht man ein Apple-Gerät. Also haben wir fast das gesamte Geld, das wir mit Pixelix im Google Play Store verdient hatten, in ein MacBook Air investiert. Im April 2025 war Pixelix schließlich auch im Apple App Store verfügbar.",
+      "vernissage": "Im Frühling 2026 haben wir uns entschieden, eine weitere Plattform namens <vernissage>Vernissage</vernissage> zu unterstützen. Wie Pixelfed ist Vernissage eine Fediverse-Plattform zum Teilen von Fotos, richtet sich aber stärker an Fotografen. Also haben wir Pixelix so umgebaut, dass es mehrere Plattformen sauber unterstützt. Mit dem Update 5.0.0 im Juli 2026 kam dann die Unterstützung für Vernissage dazu.",
+      "free": "Nach zweieinhalb Jahren Entwicklung, in denen Pixelix eine kostenpflichtige App war, haben wir uns entschieden, Pixelix für alle kostenlos zu machen.",
+      "open_source_title": "Open Source",
+      "history_title": "Geschichte",
+      "first_steps_title": "Erste Schritte",
+      "foss_title": "Freie Open-Source-Software",
+      "stats_title": "GitHub Release Stats",
+      "promoting_title": "Die App bekannt machen",
+      "ios_title": "Der Weg zu iOS",
+      "vernissage_title": "Vernissage",
+      "free_title": "Pixelix ist kostenlos",
+      "first_post_alt": "Erster Beitrag über Pixelix",
+      "old_logo_alt": "Das alte Logo von Pixelix",
+      "icon_selection_alt": "Logo-Auswahl in Pixelix",
+      "release_alt": "GitHub-Release von Pixelix Version 3.0.0"
+    }
+  },
+  "Blog": {
+    "title": "Unser Blog",
+    "description": "Wir schreiben darüber, woran wir arbeiten, was wir dabei lernen und was auch mal schiefgeht."
   }
 }

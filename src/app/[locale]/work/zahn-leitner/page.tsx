@@ -1,20 +1,39 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n-config";
 import MoreProjects from "@/src/components/projects/MoreProjects";
 import ProjectHero from "@/src/components/projects/ProjectHero";
+import { localizedMetadata } from "@/src/utils/localizedMetadata";
 
-export const metadata: Metadata = {
-  title: "Dr. Doris Leitner | Ghostbyte",
-  alternates: {
-    canonical: "https://ghostbyte.dev/work/zahn-leitner",
-  },
-};
+interface Props {
+  params: Promise<{ locale: Locale }>;
+}
 
-export default async function ZahnLeitnerPage(props: {
-  params: Promise<{ lang: Locale }>;
-}) {
-  const { lang } = await props.params;
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.zahn-leitner",
+    locale,
+  });
+
+  return localizedMetadata({
+    locale,
+    path: "/work/zahn-leitner",
+    title: t("meta_title"),
+  });
+}
+
+export default async function ZahnLeitnerPage({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.zahn-leitner",
+    locale,
+  });
+  const tCommon = await getTranslations({
+    namespace: "ProjectPages.common",
+    locale,
+  });
 
   return (
     <div>
@@ -22,17 +41,17 @@ export default async function ZahnLeitnerPage(props: {
         title="Dr. Doris Leitner"
         stats={[
           {
-            label: "Link",
+            label: tCommon("link"),
             value: "zahn-leitner.at",
             href: "https://zahn-leitner.at",
           },
           {
-            label: "Year",
+            label: tCommon("year"),
             value: "2026",
           },
           {
-            label: "Project Type",
-            value: "Website",
+            label: tCommon("project_type"),
+            value: tCommon("website"),
           },
         ]}
       />
@@ -40,7 +59,7 @@ export default async function ZahnLeitnerPage(props: {
       <div className="container mb-20">
         <Image
           src="/img/projects/doris-leitner/doris_leitner_hero.png"
-          alt="Dr. Doris Leitner Hero"
+          alt={tCommon("screenshot_alt", { name: "Dr. Doris Leitner" })}
           width={0}
           height={0}
           sizes="100vw"
@@ -48,16 +67,13 @@ export default async function ZahnLeitnerPage(props: {
           priority
         />
 
-        <h2 className="text-3xl mt-10 mb-2">Overview</h2>
-        <p className="mb-10">
-          We designed and developed a website for the dentist Dr. Doris Leitner
-          in Vienna.
-        </p>
+        <h2 className="text-3xl mt-10 mb-2">{tCommon("overview")}</h2>
+        <p className="mb-10">{t("overview")}</p>
       </div>
 
       <div className="container"></div>
 
-      <MoreProjects lang={lang} projectsToShow={["Pixelix", "Together"]} />
+      <MoreProjects lang={locale} projectsToShow={["Pixelix", "Together"]} />
     </div>
   );
 }

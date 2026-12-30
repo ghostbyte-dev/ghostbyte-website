@@ -1,5 +1,6 @@
 export type ProjectName =
     | "Pixelix"
+    | "Now & Again"
     | "Ferienhaus Lustenau"
     | "Veritate"
     | "Zahn Leitner"
@@ -13,6 +14,8 @@ export interface ProjectData {
     id: ProjectName;
     name: string;
     image: string;
+    /** Plays in place of the image, which stays as poster and fallback. */
+    video?: string;
     logo: string;
     categoryKey: string;
     descriptionKey: string;
@@ -35,9 +38,19 @@ export const PROJECTS: ProjectData[] = [
         link: "/work/pixelix",
     },
     {
+        id: "Now & Again",
+        name: "Now & Again",
+        image: "/img/projects/now_and_again_screenshot.webp",
+        logo: "/img/projects/now_and_again_logo.webp",
+        categoryKey: "mobile_application",
+        descriptionKey: "now_and_again_description",
+        link: "/work/now-and-again",
+    },
+    {
         id: "Ferienhaus Lustenau",
         name: "Ferienhaus Lustenau",
         image: "/img/projects/ferienhaus_lustenau_screenshot.png",
+        video: "/img/ferienhaus.mp4",
         logo: "/img/projects/pixelix_logo.webp",
         categoryKey: "website",
         descriptionKey: "ferienhaus_lustenau_description",

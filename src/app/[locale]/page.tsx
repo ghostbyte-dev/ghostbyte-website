@@ -1,4 +1,5 @@
 import type { Locale } from "@/i18n-config";
+import FaqSection from "@/src/components/FaqSection";
 import SocialMediaSection from "@/src/components/SocialMediaSection";
 import TeamSection from "@/src/components/TeamSection";
 import ContactSection from "../../components/ContactSection";
@@ -34,6 +35,8 @@ export default async function LandingPage(props: {
         {/* <TestimonialsSection /> */}
 
         <ContactSection />
+
+        <FaqSection lang={lang} />
       </main>
     </div>
   );

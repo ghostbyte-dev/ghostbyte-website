@@ -101,7 +101,9 @@ export default async function Footer({ lang }: { lang: Locale }) {
             </div>
 
             <div>
-              <h3 className="text-lg font-bold mb-4 text-light">Legal</h3>
+              <h3 className="text-lg font-bold mb-4 text-light">
+                {t("legal")}
+              </h3>
               <ul className="space-y-3 text-sm">
                 <li>
                   <IntlLink href="/privacy-policy" className="link-text">

@@ -81,6 +81,25 @@
 }
 
 @layer components {
+  /* Animates the FAQ answers where supported; elsewhere they open instantly. */
+  @media (prefers-reduced-motion: no-preference) {
+    .faq-item {
+      interpolate-size: allow-keywords;
+    }
+
+    .faq-item::details-content {
+      height: 0;
+      overflow: clip;
+      transition:
+        height 300ms ease,
+        content-visibility 300ms allow-discrete;
+    }
+
+    .faq-item[open]::details-content {
+      height: auto;
+    }
+  }
+
   .markdown {
     @apply text-lg leading-relaxed;
   }

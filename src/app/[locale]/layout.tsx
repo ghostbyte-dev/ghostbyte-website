@@ -103,7 +103,9 @@ export default async function RootLayout({
 
   setRequestLocale(locale);
 
-  const messages = await getMessages({ locale });
+  // The long project page texts are only rendered on the server, so they are
+  // left out of what is sent to the browser.
+  const { ProjectPages: _, ...clientMessages } = await getMessages({ locale });
 
   return (
     <html
@@ -127,7 +129,7 @@ export default async function RootLayout({
           // biome-ignore lint/security/noDangerouslySetInnerHtml: <>
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <NextIntlClientProvider locale={locale} messages={messages}>
+        <NextIntlClientProvider locale={locale} messages={clientMessages}>
           {<Navbar />}
           {children}
 

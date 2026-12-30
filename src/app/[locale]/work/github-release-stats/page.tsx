@@ -1,21 +1,40 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n-config";
 import MoreProjects from "@/src/components/projects/MoreProjects";
 import ProjectHero from "@/src/components/projects/ProjectHero";
+import { localizedMetadata } from "@/src/utils/localizedMetadata";
 
-export const metadata: Metadata = {
-  title: "Github Release Stats by Ghostbyte",
-  alternates: {
-    canonical: "https://ghostbyte.dev/work/github-release-stats",
-  },
-};
+interface Props {
+  params: Promise<{ locale: Locale }>;
+}
 
-export default async function VeritatePage(props: {
-  params: Promise<{ lang: Locale }>;
-}) {
-  const { lang } = await props.params;
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.github-release-stats",
+    locale,
+  });
+
+  return localizedMetadata({
+    locale,
+    path: "/work/github-release-stats",
+    title: t("meta_title"),
+  });
+}
+
+export default async function VeritatePage({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.github-release-stats",
+    locale,
+  });
+  const tCommon = await getTranslations({
+    namespace: "ProjectPages.common",
+    locale,
+  });
 
   return (
     <div>
@@ -23,24 +42,24 @@ export default async function VeritatePage(props: {
         title="Github Release Stats"
         stats={[
           {
-            label: "Link",
+            label: tCommon("link"),
             value: "github-release-stats.ghostbyte.dev",
             href: "https://github-release-stats.ghostbyte.dev",
           },
           {
-            label: "Started",
+            label: tCommon("started"),
             value: "2025",
           },
           {
-            label: "Project Type",
-            value: "Website",
+            label: tCommon("project_type"),
+            value: tCommon("website"),
           },
         ]}
       />
       <div className="container mb-20">
         <Image
           src="/img/projects/github-release-stats/hero.webp"
-          alt="Github Release Stats Hero"
+          alt={tCommon("screenshot_alt", { name: "Github Release Stats" })}
           width={0}
           height={0}
           sizes="100vw"
@@ -48,17 +67,14 @@ export default async function VeritatePage(props: {
           priority
         />
 
-        <h2 className="text-3xl mt-10 mb-2">Overview</h2>
-        <p className="mb-10">
-          Github Release Stats consumes the GitHub API to get stats like
-          downloads about GitHub releases and displays them beautifully.
-        </p>
+        <h2 className="text-3xl mt-10 mb-2">{tCommon("overview")}</h2>
+        <p className="mb-10">{t("overview")}</p>
       </div>
 
       <div className="container"></div>
 
       <MoreProjects
-        lang={lang}
+        lang={locale}
         projectsToShow={["Ghostbyte Library", "Pixelix"]}
       />
     </div>

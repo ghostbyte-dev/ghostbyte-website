@@ -1,6 +1,7 @@
-import { HugeiconsIcon } from "@hugeicons/react";
 import { ArrowLeft01Icon } from "@hugeicons/core-free-icons";
+import { HugeiconsIcon } from "@hugeicons/react";
 import Link from "next/link";
+import { useTranslations } from "next-intl";
 
 interface ProjectStat {
   label: string;
@@ -14,6 +15,8 @@ interface ProjectHeroProps {
 }
 
 const ProjectHero = ({ title, stats }: ProjectHeroProps) => {
+  const t = useTranslations("ProjectPages.common");
+
   return (
     <section className="w-full">
       <div className="container pt-32 md:pt-40 pb-10">
@@ -22,7 +25,7 @@ const ProjectHero = ({ title, stats }: ProjectHeroProps) => {
           className="flex items-center space-x-1.5 text-neutral-800"
         >
           <HugeiconsIcon icon={ArrowLeft01Icon} size={20} />
-          <span className="font-medium">All projects</span>
+          <span className="font-medium">{t("all_projects")}</span>
         </Link>
         <div className="w-full">
           <h1 className="font-extrabold text-neutral-800 text-4xl sm:text-4xl md:text-4xl lg:text-5xl mt-10 mb-3 leading-tight">

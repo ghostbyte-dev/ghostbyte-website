@@ -1,21 +1,40 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n-config";
 import MoreProjects from "@/src/components/projects/MoreProjects";
 import ProjectHero from "@/src/components/projects/ProjectHero";
+import { localizedMetadata } from "@/src/utils/localizedMetadata";
 
-export const metadata: Metadata = {
-  title: "Together by Ghostbyte",
-  alternates: {
-    canonical: "https://ghostbyte.dev/work/together",
-  },
-};
+interface Props {
+  params: Promise<{ locale: Locale }>;
+}
 
-export default async function VeritatePage(props: {
-  params: Promise<{ lang: Locale }>;
-}) {
-  const { lang } = await props.params;
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.together",
+    locale,
+  });
+
+  return localizedMetadata({
+    locale,
+    path: "/work/together",
+    title: t("meta_title"),
+  });
+}
+
+export default async function VeritatePage({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.together",
+    locale,
+  });
+  const tCommon = await getTranslations({
+    namespace: "ProjectPages.common",
+    locale,
+  });
 
   return (
     <div>
@@ -23,24 +42,24 @@ export default async function VeritatePage(props: {
         title="Together"
         stats={[
           {
-            label: "Link",
+            label: tCommon("link"),
             value: "together.ghostbyte.dev",
             href: "https://together.ghostbyte.dev",
           },
           {
-            label: "Started",
+            label: tCommon("started"),
             value: "2024",
           },
           {
-            label: "Project Type",
-            value: "Web App",
+            label: tCommon("project_type"),
+            value: tCommon("web_app"),
           },
         ]}
       />
       <div className="container mb-20">
         <Image
           src="/img/projects/together/hero.webp"
-          alt="Veritate Hero"
+          alt={tCommon("screenshot_alt", { name: "Together" })}
           width={0}
           height={0}
           sizes="100vw"
@@ -48,18 +67,14 @@ export default async function VeritatePage(props: {
           priority
         />
 
-        <h2 className="text-3xl mt-10 mb-2">Overview</h2>
-        <p className="mb-10">
-          Together is a web-app which tries to simplify the management of a
-          household. The main features are a shared todo list, shared shopping
-          list and a debt manager.
-        </p>
+        <h2 className="text-3xl mt-10 mb-2">{tCommon("overview")}</h2>
+        <p className="mb-10">{t("overview")}</p>
       </div>
 
       <div className="container"></div>
 
       <MoreProjects
-        lang={lang}
+        lang={locale}
         projectsToShow={["Daily Tasks", "Socialfolio"]}
       />
     </div>

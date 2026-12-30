@@ -46,7 +46,7 @@ export default async function MoreProjects({ lang, projectsToShow }: Props) {
             href="/work"
             className="relative overflow-hidden px-6 text-sm py-3 rounded-xl group border-2 border-neutral-800 text-neutral-800 font-bold hover:cursor-pointer"
           >
-            View all projects
+            {t("view_all")}
           </Link>
         </div>
       </div>

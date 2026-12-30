@@ -1,26 +1,30 @@
 import type { Metadata } from "next";
+import type { Locale } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { MoreStories } from "@/src/components/blog/more-stories";
 import { Hero } from "@/src/components/Hero";
 import { getAllPosts } from "@/src/utils/blogApi";
+import { localizedMetadata } from "@/src/utils/localizedMetadata";
 
-export const metadata: Metadata = {
-  title: "Blog | Ghostbyte",
-  alternates: {
-    canonical: "https://ghostbyte.dev/blog",
-  },
-};
+interface Props {
+  params: Promise<{ locale: Locale }>;
+}
 
-export default function BlogOverviewPage() {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ namespace: "Meta", locale });
+
+  return localizedMetadata({ locale, path: "/blog", title: t("titleBlog") });
+}
+
+export default async function BlogOverviewPage({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({ namespace: "Blog", locale });
   const allPosts = getAllPosts();
 
   return (
     <div>
-      <Hero
-        title="Our Blog"
-        description="At Ghostbyte, we love building thoughtful software and sharing what
-            we learn along the way. Here you'll find deep dives into web and app
-            development and behind-the-scenes looks at our projects."
-      />
+      <Hero title={t("title")} description={t("description")} />
 
       <div className="container">
         {allPosts.length > 0 && <MoreStories posts={allPosts} />}

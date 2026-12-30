@@ -4,6 +4,7 @@ import * as maplibregl from "maplibre-gl";
 import { useEffect, useRef } from "react";
 import "maplibre-gl/dist/maplibre-gl.css";
 import type { LngLatLike } from "maplibre-gl";
+import { useTranslations } from "next-intl";
 
 if (typeof window !== "undefined") {
   maplibregl.setWorkerUrl(
@@ -16,6 +17,7 @@ type Props = {
 };
 
 export default function MapLibreMap({ center }: Props) {
+  const t = useTranslations("Contact.map");
   const mapContainer = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
 
@@ -27,6 +29,14 @@ export default function MapLibreMap({ center }: Props) {
       style: "https://tiles.openfreemap.org/styles/bright",
       center: center as LngLatLike,
       cooperativeGestures: true,
+      locale: {
+        "Map.Title": t("title"),
+        "Marker.Title": t("marker"),
+        "AttributionControl.ToggleAttribution": t("attribution"),
+        "CooperativeGesturesHandler.WindowsHelpText": t("zoom_ctrl"),
+        "CooperativeGesturesHandler.MacHelpText": t("zoom_cmd"),
+        "CooperativeGesturesHandler.MobileHelpText": t("two_fingers"),
+      },
       attributionControl: {
         compact: true,
       },
@@ -62,7 +72,7 @@ export default function MapLibreMap({ center }: Props) {
             "top-left": [22, 0],
             "top-right": [-22, 0],
           } as any,
-        }).setText("Our office"),
+        }).setText(t("office")),
       )
       .addTo(map);
 
@@ -70,7 +80,7 @@ export default function MapLibreMap({ center }: Props) {
       marker.remove();
       map.remove();
     };
-  }, [center]);
+  }, [center, t]);
 
   return <div ref={mapContainer} className="h-full w-full" />;
 }
