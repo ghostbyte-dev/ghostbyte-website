@@ -1,21 +1,40 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n-config";
 import MoreProjects from "@/src/components/projects/MoreProjects";
 import ProjectHero from "@/src/components/projects/ProjectHero";
+import { localizedMetadata } from "@/src/utils/localizedMetadata";
 
-export const metadata: Metadata = {
-  title: "Ghostbyte Library by Ghostbyte",
-  alternates: {
-    canonical: "https://ghostbyte.dev/work/ghostbyte-library",
-  },
-};
+interface Props {
+  params: Promise<{ locale: Locale }>;
+}
 
-export default async function GhostbyteLibraryPage(props: {
-  params: Promise<{ lang: Locale }>;
-}) {
-  const { lang } = await props.params;
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.ghostbyte-library",
+    locale,
+  });
+
+  return localizedMetadata({
+    locale,
+    path: "/work/ghostbyte-library",
+    title: t("meta_title"),
+  });
+}
+
+export default async function GhostbyteLibraryPage({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({
+    namespace: "ProjectPages.ghostbyte-library",
+    locale,
+  });
+  const tCommon = await getTranslations({
+    namespace: "ProjectPages.common",
+    locale,
+  });
 
   return (
     <div>
@@ -23,24 +42,24 @@ export default async function GhostbyteLibraryPage(props: {
         title="Ghostbyte Library"
         stats={[
           {
-            label: "Link",
+            label: tCommon("link"),
             value: "library.ghostbyte.dev",
             href: "https://library.ghostbyte.dev",
           },
           {
-            label: "Started",
+            label: tCommon("started"),
             value: "2025",
           },
           {
-            label: "Project Type",
-            value: "Website",
+            label: tCommon("project_type"),
+            value: tCommon("website"),
           },
         ]}
       />
       <div className="container mb-20">
         <Image
           src="/img/projects/ghostbyte-library/hero.webp"
-          alt="Veritate Hero"
+          alt={tCommon("screenshot_alt", { name: "Ghostbyte Library" })}
           width={0}
           height={0}
           sizes="100vw"
@@ -48,17 +67,14 @@ export default async function GhostbyteLibraryPage(props: {
           priority
         />
 
-        <h2 className="text-3xl mt-10 mb-2">Overview</h2>
-        <p className="mb-10">
-          Ghostbyte Library is a large collection of links to useful websites
-          and tools.
-        </p>
+        <h2 className="text-3xl mt-10 mb-2">{tCommon("overview")}</h2>
+        <p className="mb-10">{t("overview")}</p>
       </div>
 
       <div className="container"></div>
 
       <MoreProjects
-        lang={lang}
+        lang={locale}
         projectsToShow={["Ferienhaus Lustenau", "Pixelix"]}
       />
     </div>

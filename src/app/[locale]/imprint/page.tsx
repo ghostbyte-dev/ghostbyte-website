@@ -27,17 +27,17 @@ export async function generateMetadata({
 }
 
 export default async function Imprint(props: {
-  params: Promise<{ lang: Locale }>;
+  params: Promise<{ locale: Locale }>;
 }) {
-  const { lang } = await props.params;
+  const { locale } = await props.params;
 
-  const t = await getTranslations({ namespace: "Imprint", locale: lang });
+  const t = await getTranslations({ namespace: "Imprint", locale });
 
   return (
     <div className="">
       <Hero
-        title="Imprint"
-        description="The not-so-exciting but important details about who's behind this site."
+        title={t("title")}
+        description={t("description")}
       />
 
       <section className="container pb-40">
@@ -53,7 +53,7 @@ export default async function Imprint(props: {
           <h2 className="font-bold text-2xl mt-3">
             {t("contact_information")}
           </h2>
-          <p>Email: hey@ghostbyte.dev</p>
+          <p>{t("email")}: hey@ghostbyte.dev</p>
 
           <h2 className="font-bold text-2xl mt-3">
             {t("disclaimer_headline")}

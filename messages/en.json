@@ -10,14 +10,18 @@
     "turning_ideas_in_digital_reality": "Turning Ideas Into Digital Reality",
     "ghostbyte_all_rights_reserved": "Ghostbyte. All rights reserved.",
     "navigation": "Navigation",
-    "blog": "Blog"
+    "blog": "Blog",
+    "legal": "Legal"
   },
   "Hero": {
     "title_line_1": "Turning Ideas Into",
     "title_line_2": "Digital Reality",
     "description": "Ghostbyte is a small software studio based in Austria. We design and build websites, apps, and custom software that are fast, reliable, and made to solve real problems.",
     "view_our_work": "View our Work",
-    "contact_us": "Contact us"
+    "contact_us": "Contact us",
+    "headline_1": "We build",
+    "headline_2": "Modern",
+    "headline_3": "Software"
   },
   "Projects": {
     "features_projects": "Featured Projects",
@@ -37,7 +41,9 @@
     "ferienhaus_lustenau_description": "A website that helps guests discover and book a holiday home in Lustenau.",
     "zahn_leitner_description": "A clean and approachable website for a dental practice in Vienna.",
     "website": "Website",
-    "more_projects_title": "More projects"
+    "more_projects_title": "More projects",
+    "view_all": "View all projects",
+    "title": "Our work"
   },
   "Team": {
     "title": "Our Team",
@@ -59,9 +65,23 @@
     "subject_label": "Subject",
     "subject_placeholder": "What's this about?",
     "message_label": "Message",
-    "message_placeholder": "Tell us about yur project...",
+    "message_placeholder": "Tell us about your project...",
     "send_message": "Send Message",
-    "mail_directly": "Or email us directly at"
+    "mail_directly": "Or email us directly at",
+    "sending": "Sending...",
+    "success": "Thank you for your message!",
+    "error": "Your message could not be sent. Please try again or email us directly.",
+    "vienna": "Vienna",
+    "austria": "Austria",
+    "map": {
+      "office": "Our office",
+      "title": "Map",
+      "marker": "Map marker",
+      "attribution": "Toggle attribution",
+      "zoom_ctrl": "Use Ctrl + scroll to zoom the map",
+      "zoom_cmd": "Use ⌘ + scroll to zoom the map",
+      "two_fingers": "Use two fingers to move the map"
+    }
   },
   "Services": {
     "title": "Our Services",
@@ -85,10 +105,37 @@
     "disclaimer_headline": "Disclaimer",
     "disclaimer_content": "The information contained on this website is for general information purposes only. Ghostbyte GesbR does not guarantee the accuracy, completeness, or usefulness of any information on this site.",
     "liability_headline": "Liability for Links",
-    "liability_content": "This website may contain links to external websites. Ghostbyte GesbR has no control over the content of external websites and is not responsible for them."
+    "liability_content": "This website may contain links to external websites. Ghostbyte GesbR has no control over the content of external websites and is not responsible for them.",
+    "description": "The not-so-exciting but important details about who's behind this site.",
+    "email": "Email"
   },
   "Privacy": {
-    "title": "Privacy Policy"
+    "title": "Privacy Policy",
+    "description": "Your privacy matters. Here's how we deal with your information.",
+    "general": {
+      "title": "General Information",
+      "text": "We take the protection of your personal data seriously. This website is designed to use as little personal data as possible.\n\nPersonal data is only processed if it is technically necessary or if you voluntarily provide it (e.g. via the contact form)."
+    },
+    "hosting": {
+      "title": "Hosting",
+      "text": "This website is hosted by Netlify, Inc. When you access this website, Netlify may automatically process technical data (such as IP address, browser type, and access time) in server log files."
+    },
+    "tracking": {
+      "title": "No Tracking / Analytics",
+      "text": "We do not use cookies for tracking, analytics tools, or advertising services. No user profiling or behavioral tracking takes place."
+    },
+    "contact_form": {
+      "title": "Contact Form",
+      "text": "If you contact us via the contact form, the data you provide (such as name, email address, and message content) will be processed solely for the purpose of handling your inquiry."
+    },
+    "email": {
+      "title": "Email Communication",
+      "text": "If you contact us via email (directly or through the contact form), your message will be stored for processing the inquiry. Please note that email communication may be transmitted via external email service providers depending on your email infrastructure."
+    },
+    "changes": {
+      "title": "Changes to This Privacy Policy",
+      "text": "We reserve the right to update this privacy policy to reflect legal requirements or changes in our services."
+    }
   },
   "Meta": {
     "title": "Ghostbyte – Web & App Development Studio in Austria",
@@ -96,7 +143,9 @@
     "descriptionImprint": "Imprint of Ghostbyte",
     "titleImprint": "Ghostbyte - Imprint",
     "titlePrivacy": "Ghostbyte - Privacy Policy",
-    "descriptionPrivacy": "Privacy Policy of Ghostbyte"
+    "descriptionPrivacy": "Privacy Policy of Ghostbyte",
+    "titleWork": "Work | Ghostbyte",
+    "titleBlog": "Blog | Ghostbyte"
   },
   "Faq": {
     "title": "FAQ",
@@ -128,5 +177,115 @@
       "question": "Do we also improve existing websites?",
       "answer": "Yes. We make existing websites faster, more accessible and easier to find on search engines. We start by looking at the current site and working out what will help most."
     }
+  },
+  "ProjectPages": {
+    "common": {
+      "all_projects": "All projects",
+      "overview": "Overview",
+      "link": "Link",
+      "started": "Started",
+      "project_start": "Project Start",
+      "year": "Year",
+      "project_type": "Project Type",
+      "downloads": "Downloads",
+      "users": "Users",
+      "source_code": "Source Code",
+      "app": "App",
+      "website": "Website",
+      "web_app": "Web App",
+      "web_platform": "Web Platform",
+      "screenshot_alt": "Screenshot of {name}"
+    },
+    "veritate": {
+      "meta_title": "Veritate | Ghostbyte",
+      "overview": "We designed and developed a website for the viennese metal band Veritate. The goal of this project was to create a visually pleasing landing page which has the most important infos like upcoming concerts right at the front page. The main page Additonally to developing, we are also maintaining the website by adding new content and keepping dependencies up to date to prevent security issues."
+    },
+    "zahn-leitner": {
+      "meta_title": "Dr. Doris Leitner | Ghostbyte",
+      "overview": "We designed and developed a website for the dentist Dr. Doris Leitner in Vienna."
+    },
+    "ferienhaus-lustenau": {
+      "meta_title": "Ferienhaus Lustenau website by Ghostbyte",
+      "overview": "This is a one-pager website which aims to give a holiday home in Lustenau a web appearance. It features important infos like contact and pricing while having many images to give the customer a good overview of what they are booking."
+    },
+    "socialfolio": {
+      "meta_title": "Socialfolio | Ghostbyte",
+      "overview": "Socialfolio is a Web-App where users can register an account and create a sharable personal portfolio page."
+    },
+    "together": {
+      "meta_title": "Together by Ghostbyte",
+      "overview": "Together is a web-app which tries to simplify the management of a household. The main features are a shared todo list, shared shopping list and a debt manager."
+    },
+    "github-release-stats": {
+      "meta_title": "Github Release Stats by Ghostbyte",
+      "overview": "Github Release Stats consumes the GitHub API to get stats like downloads about GitHub releases and displays them beautifully."
+    },
+    "ghostbyte-library": {
+      "meta_title": "Ghostbyte Library by Ghostbyte",
+      "overview": "Ghostbyte Library is a large collection of links to useful websites and tools."
+    },
+    "daily-tasks": {
+      "meta_title": "Daily Tasks by Ghostbyte",
+      "overview": "Daily Tasks is a mobile app for the Ivy Lee Method, which is a productivity method. Daily Tasks is available for Android in Google Play Store."
+    },
+    "now-and-again": {
+      "meta_title": "Now & Again by Ghostbyte",
+      "features": {
+        "home": {
+          "alt": "Task list in Now & Again with a progress bar for each task",
+          "title": "See what's due",
+          "text": "Each bar has one segment per day. It turns orange when a task is due today and red when it's overdue. The label next to it says the same in words."
+        },
+        "edit": {
+          "alt": "Editing a task and its interval in Now & Again",
+          "title": "Set your own interval",
+          "text": "Choose anything from 1 to 365 days. Forgot to check something off? Just change the date you last did it."
+        },
+        "widget": {
+          "alt": "Now & Again widget on a phone's home screen",
+          "title": "Check off from the home screen",
+          "text": "The widget shows your tasks and lets you mark them as done without opening the app."
+        }
+      },
+      "overview": "Some things matter because you do them regularly: calling a friend, watering the plants, going for a run. In Now & Again, you choose the longest break you're okay with for each task. Check it off when you've done it, and the clock starts over. Doing it early is always fine.",
+      "overview_more": "A daily reminder tells you what's due and stays quiet when there's nothing to do. The app needs no account and has no ads or tracking. Your tasks stay on your device.",
+      "hero_alt": "Now & Again task list, home screen widget and task editor"
+    },
+    "pixelix": {
+      "meta_title": "Pixelix | Ghostbyte",
+      "overview": "With Pixelix we are developing a functional, feature-rich and beautiful mobile client for the fediverse Software <pixelfed>Pixelfed</pixelfed> .",
+      "availability": "Pixelix is available for free on Google Play Store, Apple App Store, F-Droid and GitHub Releases.",
+      "license": "Pixelix is licensed under the GNU General Public License v3.0 (GPL-3.0) and the source code is available on <github>GitHub</github> .",
+      "first_steps_1": "We started developing Pixelix in December 2023. The idea originated because of the bad state the original Pixelfed app were in back then. So we decided to develop our own solution. Another reason to start this project was that we already developed small native Android apps using Android Studio in the past and wanted to try something larger for the first time.",
+      "first_steps_2": "Version 1.0 was released three month later on March 15. 2024 in Google Play Store with a price tag of 2€. Back then the App had a different logo. At the beginning we didn't have a clear plan in which Pixelix would go. Especially regarding design. Our first idea was to give the app a playful design with many fun graphics like the logo itself. Turns out the logo was not so well received by the users out of multiple reasons. One being that the logo looks more like a game logo and not for a social media app. And another one being that it was AI generated.",
+      "first_steps_3": "In the first few weeks the app had really few users. It felt like our Mastodon posts were posted into the void without real interactions or too much interest in the app. In order to get get more users onboarded and receive more potential feedback, in April 2024 we made the app available for free on Play Store for a few days.",
+      "first_steps_4": "End of May 2024 Pixelix finally got rid of it's controversal first logo and moved to the current one. We designed the logo ourself. The pixelated letter \"P\" fits well with the name Pixelix. The new version was also well recieved by the community. Since we wanted to keep the old logo in some way, we added the custom logo feature to the app, which includes multiple logo variants.",
+      "first_steps_5": "While the first app version was pretty barebone. Only a few months after its first release, Pixelix already had features like support for multiple accounts, Pixelfed collections, fediverse software detection and more.",
+      "foss_1": "Pixelix was not open source from the beginning. But after we recognised real interest from the community for Pixelix to be open source, we finally made the GitHub repository public in June 2024. After some research we decided that the GPL-3.0 is a good fit for Pixelix and aligns with our values, so that's the license the app is released under.",
+      "foss_2": "While we opened the source code, we initially didn't publish an APK for free. This changed a few month later, when we released the APK of version 3.0.0 as GitHub release too (additional to the Play Store release).",
+      "stats": "While Google provides then number of downloads and other interesting stats about the Play Store release, this is not possible on GitHub. So we kind of lost track of how many people really installed and use our app. To solve this we developed a small website that extracts the download numbers from a GitHub API and displays it together with some other stats. This project is called <stats>GitHub Release Stats</stats> and it can be used to also track GitHub releases other than Pixelix.",
+      "promoting_1": "Since Pixelfed is a Fediverse service, we wrote about the project and promoted it on Mastodon. In the beginning from our private Mastodon accounts. At end of january 2025 we created a dedicated Mastodon account for Pixelix in order to separate the posts about Pixelix and our private posts.",
+      "promoting_2": "On January 14. 2025 the app was also available on F-Droid.",
+      "ios": "Pixelix was developed exclusively for Android, and we never had any plans to develop an iOS version. But that should change end of January 2025 when <konstantin>Konstantin</konstantin> , a developer at JetBrains contacted us and showed us the technology Compose Multiplatform. Compose Multiplatform is a way to develop apps for multiple platforms from one single codebase. Konstantin offered us that he would migrate our whole project to Compose Multiplatform if we are interested. Of course we couldn't decline that offer, both out of curiosity and simply because of the opportunity to make Pixelix also available for Apple devices. The migration worked really well, and only some weeks later the app was working on iOS too. In order to publish an app on Apple App Store, an Apple Device is required. So we invested almost all the money we earned from selling Pixelix on Google Play Store in a MacBook Air. And in April 2025, Pixelix was finally available on Apple App Store too.",
+      "vernissage": "In Spring 2026 we decided to add support for another platform called <vernissage>Vernissage</vernissage> . Vernissage is also a Fediverse photo sharing platform like Pixelfed, but more specialized towards photographers. So we refactored Pixelix to support multiple platforms in a clean way. And with Pixelix update 5.0.0 in July 2026 we added support for Vernissage.",
+      "free": "After two and a half years of developing Pixelix and having it as a paid app, we've decided to make Pixelix free for everyone.",
+      "open_source_title": "Open Source",
+      "history_title": "History",
+      "first_steps_title": "First Steps",
+      "foss_title": "Free and Open Source Software",
+      "stats_title": "GitHub Release Stats",
+      "promoting_title": "Promoting the app",
+      "ios_title": "Migration to iOS",
+      "vernissage_title": "Vernissage",
+      "free_title": "Pixelix is free",
+      "first_post_alt": "First post about Pixelix",
+      "old_logo_alt": "The old Pixelix logo",
+      "icon_selection_alt": "Logo selection in Pixelix",
+      "release_alt": "GitHub release of Pixelix version 3.0.0"
+    }
+  },
+  "Blog": {
+    "title": "Our Blog",
+    "description": "At Ghostbyte, we love building thoughtful software and sharing what we learn along the way. Here you'll find deep dives into web and app development and behind-the-scenes looks at our projects."
   }
 }

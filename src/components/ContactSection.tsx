@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { useForm } from "react-hook-form";
+import { toast } from "react-toastify";
 import { sendEmail } from "../utils/sendEmail";
 import MapLibreMap from "./LeafletMap";
 
@@ -25,7 +26,10 @@ export default function ContactSection() {
   async function onSubmit(data: FormData) {
     const ok = await sendEmail(data);
     if (ok) {
+      toast.success(t("success"));
       reset();
+    } else {
+      toast.error(t("error"));
     }
   }
 
@@ -55,7 +59,7 @@ export default function ContactSection() {
                 >
                   <span>Sonnenstraße 11a</span>
                   <span>6890, Lustenau</span>
-                  <span>Austria</span>
+                  <span>{t("austria")}</span>
                 </Link>
               </div>
             </div>
@@ -65,7 +69,7 @@ export default function ContactSection() {
           </div>
           <div className="flex flex-col gap-4">
             <div>
-              <h3 className="text-lg text-light mb-3">Wien</h3>
+              <h3 className="text-lg text-light mb-3">{t("vienna")}</h3>
               <div>
                 <Link
                   className="hover:text-light hover:underline duration-300 flex flex-col"
@@ -74,8 +78,8 @@ export default function ContactSection() {
                   href={"https://maps.app.goo.gl/ZGsChgLi4jGyq8ra6"}
                 >
                   <span>Wallensteinstraße 64/15</span>
-                  <span>1200 Wien</span>
-                  <span>Austria</span>
+                  <span>1200 {t("vienna")}</span>
+                  <span>{t("austria")}</span>
                 </Link>
               </div>
             </div>

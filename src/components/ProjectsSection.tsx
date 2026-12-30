@@ -58,7 +58,7 @@ export default async function ProjectsSection({ lang }: { lang: Locale }) {
             href="work"
             className="relative overflow-hidden px-6 text-sm py-3 rounded-xl group border-2 border-neutral-800 text-neutral-800 font-bold hover:cursor-pointer"
           >
-            View All Projects
+            {t("view_all")}
           </Link>
         </div>
       </div>

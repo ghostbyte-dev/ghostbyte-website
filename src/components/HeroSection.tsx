@@ -11,11 +11,11 @@ export default async function HeroSection({ lang }: { lang: Locale }) {
           <div className="flex flex-col justify-cente space-y-4">
             <div className="space-y-2">
               <h1 className="text-5xl sm:text-6xl md:text-7xl xl:text-8xl font-extrabold text-neutral-800 uppercase">
-                <span>We build</span>
+                <span>{t("headline_1")}</span>
                 <br />
-                <span className="">Modern</span>
+                <span>{t("headline_2")}</span>
                 <br />
-                <span className="">Software</span>
+                <span>{t("headline_3")}</span>
               </h1>
               <p className="max-w-4/5 md:max-w-[600px] text-neutral-600 mt-6 md:text-xl">
                 {t("description")}

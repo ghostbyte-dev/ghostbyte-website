@@ -1,4 +1,3 @@
-import { toast } from "react-toastify";
 import type { FormData } from "../components/ContactSection";
 
 export async function sendEmail(data: FormData): Promise<boolean> {
@@ -17,11 +16,9 @@ export async function sendEmail(data: FormData): Promise<boolean> {
       throw new Error(response.error || "Failed to send email");
     }
 
-    toast.success("Thank you for your email");
     return true;
   } catch (err) {
     console.error(err);
-    toast.error("Failed to send email");
     return false;
   }
 }

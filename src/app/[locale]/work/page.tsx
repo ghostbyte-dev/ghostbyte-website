@@ -4,19 +4,25 @@ import type { Locale } from "@/i18n-config";
 import { Hero } from "@/src/components/Hero";
 import Project from "@/src/components/Project";
 import { PROJECTS, type ResolvedProjectData } from "@/src/data/projects";
+import { localizedMetadata } from "@/src/utils/localizedMetadata";
 
-export const metadata: Metadata = {
-  title: "Work | Ghostbyte",
-  alternates: {
-    canonical: "https://ghostbyte.dev/work",
-  },
-};
+interface Props {
+  params: Promise<{ locale: Locale }>;
+}
 
-export default async function WorkOverviewPage({ lang }: { lang: Locale }) {
-  const t = await getTranslations({ namespace: "Projects", locale: lang });
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ namespace: "Meta", locale });
+
+  return localizedMetadata({ locale, path: "/work", title: t("titleWork") });
+}
+
+export default async function WorkOverviewPage({ params }: Props) {
+  const { locale } = await params;
+  const t = await getTranslations({ namespace: "Projects", locale });
   return (
     <div className="mb-32">
-      <Hero title="Our work" description={t("description")} />
+      <Hero title={t("title")} description={t("description")} />
 
       <div className="container relative">
         <div className="grid gap-x-10 gap-y-16 mt-6 lg:grid-cols-2">
