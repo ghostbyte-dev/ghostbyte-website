@@ -3,6 +3,11 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  // Keep `next dev` from generating AGENTS.md
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
   async rewrites() {
     return [
       {
