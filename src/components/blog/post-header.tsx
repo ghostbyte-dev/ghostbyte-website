@@ -13,7 +13,7 @@ export function PostHeader({ title, coverImage, date, author }: Props) {
   return (
     <>
       <div className="max-w-2xl mx-auto">
-        <h1 className="text-3xl md:text-5xl lg:text-5xl font-bold tracking-tighter leading-tight md:leading-none mb-7">
+        <h1 className="text-3xl md:text-5xl lg:text-5xl font-bold tracking-tighter leading-tight mb-7">
           {title}
         </h1>{" "}
         {/* <p className="font-semibold text-md md:text-lg text-neutral-800 mb-10">

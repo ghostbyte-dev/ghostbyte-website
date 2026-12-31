@@ -14,6 +14,9 @@
 	"[json]": {
 		"editor.defaultFormatter": "biomejs.biome"
 	},
+	"[markdown]": {
+		"editor.formatOnSave": false
+	},
 	"biome.lsp.bin": "node_modules/.bin/biome",
 	"i18n-ally.localesPaths": [
 		"messages",
