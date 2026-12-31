@@ -1,13 +1,14 @@
 ---
+
 title: "The Ivy Lee Method"
 excerpt: "A simple way to plan your day: how the Ivy Lee Method works, where it comes from and when it is not the right tool."
-coverImage: "/img/projects/daily-tasks/hero.webp"
+coverImage: "/assets/blog/ivy-lee-method/ivy-lee-cover.webp"
 date: "2026-12-30"
 author:
   name: Daniel Hiebeler
   picture: "/assets/blog/authors/daniel.webp"
 ogImage:
-  url: "/img/projects/daily-tasks/hero.webp"
+  url: "/assets/blog/ivy-lee-method/ivy-lee-cover.webp"
 ---
 
 Most to-do lists only grow. You add things faster than you finish them, and at some point the list is so long that you'd rather not open it at all.
@@ -62,7 +63,7 @@ If your day mostly consists of reacting to other people, for example in customer
 
 It also has no place for deadlines, appointments or long-term planning. You still need a calendar, and probably a second list where you collect everything that isn't for tomorrow.
 
-And the method doesn't tell you *what* is important. If you put the wrong tasks on the list, you will very efficiently do the wrong things.
+And the method doesn't tell you _what_ is important. If you put the wrong tasks on the list, you will very efficiently do the wrong things.
 
 ## Common questions
 
