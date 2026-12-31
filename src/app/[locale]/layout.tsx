@@ -5,13 +5,13 @@ import { Inter } from "next/font/google";
 import type React from "react";
 import "./globals.css";
 import { notFound } from "next/navigation";
-import Script from "next/script";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import {
   getMessages,
   getTranslations,
   setRequestLocale,
 } from "next-intl/server";
+import PlausibleProvider from "next-plausible";
 import { ToastContainer } from "react-toastify";
 import type { Organization, WithContext } from "schema-dts";
 import ConsoleGhost from "@/src/components/ConsoleGhost";
@@ -114,11 +114,7 @@ export default async function RootLayout({
       suppressHydrationWarning
     >
       <head>
-        <Script
-          strategy="afterInteractive"
-          data-domain="ghostbyte.dev"
-          src="/js/script.hash.outbound-links.js"
-        />
+        <PlausibleProvider />
         <link rel="me" href="https://mastodon.social/@Pixelix" />
       </head>
 

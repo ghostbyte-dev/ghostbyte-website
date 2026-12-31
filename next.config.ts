@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { withPlausibleProxy } from "next-plausible";
 
 const nextConfig: NextConfig = {
   output: "standalone",
@@ -8,20 +9,10 @@ const nextConfig: NextConfig = {
   experimental: {
     agentUpgrade: false,
   },
-  async rewrites() {
-    return [
-      {
-        source: "/js/script.hash.outbound-links.js",
-        destination:
-          "https://plausible.ghostbyte.dev/js/script.hash.outbound-links.js",
-      },
-      {
-        source: "/api/event",
-        destination: "https://plausible.ghostbyte.dev/api/event",
-      },
-    ];
-  },
 };
 
 const withNextIntl = createNextIntlPlugin();
-export default withNextIntl(nextConfig);
+const withPlausible = withPlausibleProxy({
+  src: "https://plausible.ghostbyte.dev/js/pa-iVG97a4mBbN40CFPoVSZY.js",
+});
+export default withPlausible(withNextIntl(nextConfig));
