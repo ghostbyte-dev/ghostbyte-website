@@ -56,7 +56,7 @@ export default async function VeritatePage({ params }: Props) {
           },
           {
             label: tCommon("downloads"),
-            value: "500+",
+            value: "1000+",
           },
         ]}
       />
@@ -73,9 +73,22 @@ export default async function VeritatePage({ params }: Props) {
 
         <h2 className="text-3xl mt-10 mb-2">{tCommon("overview")}</h2>
         <p className="mb-10">{t("overview")}</p>
-      </div>
 
-      <div className="container"></div>
+        <h2 className="text-3xl mt-10 mb-2">{t("method_title")}</h2>
+        <p className="mb-10">
+          {t.rich("method", {
+            blog: (chunks) => (
+              <Link href="/blog/ivy-lee-method" className="underline">
+                {chunks}
+              </Link>
+            ),
+          })}
+        </p>
+
+        <h2 className="text-3xl mt-10 mb-2">{t("app_title")}</h2>
+        <p className="mb-4">{t("app_lists")}</p>
+        <p>{t("app_widget")}</p>
+      </div>
 
       <MoreProjects
         lang={locale}

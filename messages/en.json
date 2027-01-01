@@ -226,7 +226,12 @@
     },
     "daily-tasks": {
       "meta_title": "Daily Tasks by Ghostbyte",
-      "overview": "Daily Tasks is a mobile app for the Ivy Lee Method, which is a productivity method. Daily Tasks is available for Android in Google Play Store."
+      "overview": "Most to-do lists only grow. Daily Tasks keeps yours short: one list for today and one for tomorrow. It is a minimalist app for the Ivy Lee Method, a productivity method that is over 100 years old, and is available for Android on Google Play.",
+      "method_title": "The method",
+      "method": "In the evening, you write down around six tasks for the next day and sort them by importance. The next day, you start with the first one and work your way down the list. Where the method comes from and when it is not the right tool is covered in our <blog>blog post about the Ivy Lee Method</blog>.",
+      "app_title": "The app",
+      "app_lists": "The app opens with today's tasks. You check them off as you go, and a progress bar shows how many are done. When you are ready to plan ahead, one tap takes you to the list for tomorrow.",
+      "app_widget": "With the home screen widget, you can see today's list and your progress without opening the app."
     },
     "now-and-again": {
       "meta_title": "Now & Again by Ghostbyte",
